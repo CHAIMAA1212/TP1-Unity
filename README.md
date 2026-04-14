@@ -1,7 +1,7 @@
 # TP 1 : Simulation interactive et collecte de données
 
 ## Description
-Ce projet consiste à créer une scène 3D interactive avec Unity 6.4 où un utilisateur peut se déplacer et interagir avec des objets, tout en enregistrant ses actions pour analyse.
+Ce TP consiste à créer une scène 3D interactive avec Unity 6.4 où un utilisateur peut se déplacer et interagir avec des objets, tout en enregistrant ses actions pour analyse.
 
 ## Objectifs
 - Créer une scène 3D simple
@@ -17,7 +17,6 @@ Ce projet consiste à créer une scène 3D interactive avec Unity 6.4 où un uti
 ## Technologies
 - Unity 6.4
 - C#
-- JSON / CSV
 
 ## Exécution
 1. Ouvrir le projet avec Unity Hub  
