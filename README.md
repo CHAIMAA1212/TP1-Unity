@@ -12,7 +12,6 @@ Ce TP consiste à créer une scène 3D interactive avec Unity 6.4 où un utilisa
 ## Fonctionnalités
 - Déplacement du joueur
 - Interaction avec des objets (changement de couleur + console)
-- Enregistrement des données en JSON ou CSV
 
 ## Technologies
 - Unity 6.4
